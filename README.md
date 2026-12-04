@@ -164,6 +164,8 @@ Lors d’une partie jouée avec Codex depuis le [plateau du jeu](https://leelee-
 
 Les deux jeux ont donné les mêmes résultats sur la suite commune. Les **23 contrôles de l’API 0.2** et les **1 296 codes secrets** ont tous réussi, sans écart ni interruption. Cela confirme, dans les cas testés, le calcul des indices avec répétitions, le refus des propositions invalides sans perte d’essai, la victoire et la défaite au dixième essai, ainsi que la remise à zéro.
 
+[Rapport de mon jeu](docs/preuves/atelier7-rapport-mon-jeu.md) · [Rapport du jeu de ma camarade](docs/preuves/atelier7-rapport-jeu-camarade.md)
+
 **Ce qu’il reste à vérifier.** Chaque code secret a été testé avec une proposition de référence et, si nécessaire, la proposition exacte. Les autres paires secret–proposition restent à explorer. L’essai sur le plateau de ma camarade a aussi montré un point que les résultats de l’API ne révèlent pas. Quand la quatrième case était vide, les dix essais ont bien été conservés, mais le message « Couleur non autorisée » ne disait pas quelle case compléter. Un message qui indique la case vide rendrait la correction plus claire.
 
 ## Essai sur petit écran du 27 novembre
