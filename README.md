@@ -156,6 +156,10 @@ Le site publié a aussi été ouvert et utilisé le 18 novembre : proposition in
 
 Test croisé avec un binôme : **non réalisé**, confirmé le 18 novembre. Il ne faut pas le confondre avec les essais automatiques. Les [critères d’évaluation](https://docs.google.com/document/d/12frV3vQ_56p4iZkzQG4BskaaSHbMgCwzQUwbAcS2S5A/edit) prévoient le retour après essai du jeu d’un camarade pour J2.
 
+## Essai du jeu d’une camarade
+
+Lors d’une partie jouée avec Codex depuis le [plateau du jeu](https://leelee-heg.github.io/code-secret/), j’ai fait valider trois couleurs en laissant le quatrième emplacement vide. Le jeu a conservé les dix essais, mais le message « Couleur non autorisée » pouvait faire croire qu’une couleur déjà choisie était incorrecte. Je suggère d’afficher « Choisissez une couleur pour le 4ᵉ emplacement » et de mettre en évidence la case vide.
+
 ## Essai sur petit écran du 27 novembre
 
 Scénario écrit avant l’essai : composer rouge, bleu, vert, jaune, valider puis retrouver la proposition et ses deux indices dans l’historique. Les nombres précis ne sont pas fixés à l’avance car le secret est aléatoire.
