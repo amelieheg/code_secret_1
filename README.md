@@ -160,6 +160,12 @@ Test croisé avec un binôme : **non réalisé**, confirmé le 18 novembre. Il n
 
 Lors d’une partie jouée avec Codex depuis le [plateau du jeu](https://leelee-heg.github.io/code-secret/), j’ai fait valider trois couleurs en laissant le quatrième emplacement vide. Le jeu a conservé les dix essais, mais le message « Couleur non autorisée » pouvait faire croire qu’une couleur déjà choisie était incorrecte. Je suggère d’afficher « Choisissez une couleur pour le 4ᵉ emplacement » et de mettre en évidence la case vide.
 
+### Bilan de l’atelier
+
+Les deux jeux ont donné les mêmes résultats sur la suite commune. Les **23 contrôles de l’API 0.2** et les **1 296 codes secrets** ont tous réussi, sans écart ni interruption. Cela confirme, dans les cas testés, le calcul des indices avec répétitions, le refus des propositions invalides sans perte d’essai, la victoire et la défaite au dixième essai, ainsi que la remise à zéro.
+
+**Ce qu’il reste à vérifier.** Chaque code secret a été testé avec une proposition de référence et, si nécessaire, la proposition exacte. Les autres paires secret–proposition restent à explorer. L’essai sur le plateau de ma camarade a aussi montré un point que les résultats de l’API ne révèlent pas. Quand la quatrième case était vide, les dix essais ont bien été conservés, mais le message « Couleur non autorisée » ne disait pas quelle case compléter. Un message qui indique la case vide rendrait la correction plus claire.
+
 ## Essai sur petit écran du 27 novembre
 
 Scénario écrit avant l’essai : composer rouge, bleu, vert, jaune, valider puis retrouver la proposition et ses deux indices dans l’historique. Les nombres précis ne sont pas fixés à l’avance car le secret est aléatoire.
